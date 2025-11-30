@@ -1,0 +1,147 @@
+
+{
+    "merchantLogin": {
+        "en": "Merchant Login",
+        "ar": "دخول التاجر"
+    },
+    "merchantLoginDescription": {
+        "en": "Enter your credentials to access your store dashboard.",
+        "ar": "أدخل بيانات الاعتماد الخاصة بك للوصول إلى لوحة تحكم متجرك."
+    },
+    "noAccount": {
+        "en": "Don't have an account?",
+        "ar": "ليس لديك حساب؟"
+    },
+    "createStore": {
+        "en": "Sign up",
+        "ar": "اشتراك"
+    },
+    "merchantDashboard": {
+        "en": "Merchant Dashboard",
+        "ar": "لوحة تحكم التاجر"
+    },
+    "yourStore": {
+        "en": "Your Store",
+        "ar": "متجرك"
+    },
+    "products": {
+        "en": "Products",
+        "ar": "المنتجات"
+    },
+    "categories": {
+        "en": "Categories",
+        "ar": "الفئات"
+    },
+    "brands": {
+        "en": "Brands",
+        "ar": "العلامات التجارية"
+    },
+    "orders": {
+        "en": "Orders",
+        "ar": "الطلبات"
+    },
+    "customers": {
+        "en": "Customers",
+        "ar": "العملاء"
+    },
+    "reportsAndStats": {
+        "en": "Reports & Stats",
+        "ar": "التقارير والإحصائيات"
+    },
+    "storeSettings": {
+        "en": "Store Settings",
+        "ar": "إعدادات المتجر"
+    },
+    "paymentsAndShipping": {
+        "en": "Payments & Shipping",
+        "ar": "المدفوعات والشحن"
+    },
+    "paginationPrevious": {
+        "en": "Previous",
+        "ar": "السابق"
+    },
+    "paginationNext": {
+        "en": "Next",
+        "ar": "التالي"
+    },
+    "content": {
+        "en": "Content",
+        "ar": "المحتوى"
+    },
+    "marketplace": {
+        "en": "Marketplace",
+        "ar": "منصة السوق"
+    },
+    "affiliateMarketing": {
+        "en": "Affiliate Marketing",
+        "ar": "التسويق بالعمولة"
+    },
+    "loyaltyProgram": {
+        "en": "Loyalty Program",
+        "ar": "نظام الولاء"
+    },
+    "specialOffers": {
+        "en": "Special Offers",
+        "ar": "العروض الخاصة"
+    },
+    "marketingTools": {
+        "en": "Marketing Tools",
+        "ar": "أدوات التسويق"
+    },
+    "abandonedCarts": {
+        "en": "Abandoned Carts",
+        "ar": "السلات المتروكة"
+    },
+    "questionsAndReviews": {
+        "en": "Questions & Reviews",
+        "ar": "الأسئلة والتقييمات"
+    },
+    "informationalPages": {
+        "en": "Informational Pages",
+        "ar": "الصفحات التعريفية"
+    },
+    "blog": {
+        "en": "Blog",
+        "ar": "المدونة"
+    },
+    "governmentServices": {
+        "en": "Government Services",
+        "ar": "الخدمات الحكومية"
+    },
+    "storeDesign": {
+        "en": "Store Design",
+        "ar": "تصميم المتجر"
+    },
+    "walletAndSavings": {
+        "en": "Wallet & Billings",
+        "ar": "المحفظة والفواتير"
+    },
+    "storePackage": {
+        "en": "Store Package",
+        "ar": "باقة المتجر"
+    },
+    "visitAppStore": {
+        "en": "Visit App Store",
+        "ar": "زيارة متجر التطبيقات"
+    },
+    "installedApps": {
+        "en": "Installed Apps",
+        "ar": "التطبيقات المثبتة"
+    },
+    "marketing": {
+        "en": "Marketing",
+        "ar": "التسويق"
+    },
+    "settings": {
+        "en": "Settings",
+        "ar": "الإعدادات"
+    },
+    "appStore": {
+        "en": "App Store",
+        "ar": "متجر التطبيقات"
+    },
+    "sales": {
+        "en": "Sales",
+        "ar": "المبيعات"
+    }
+}

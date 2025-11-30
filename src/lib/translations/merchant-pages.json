@@ -1,0 +1,31 @@
+
+{
+    "pagesDevTitle": {
+        "en": "Informational Pages Management is Under Development",
+        "ar": "إدارة الصفحات التعريفية قيد التطوير"
+    },
+    "pagesDevDesc": {
+        "en": "Here you will be able to create and edit pages like 'About Us', 'Terms of Service', and 'Return Policy'.",
+        "ar": "هنا ستتمكن من إنشاء وتعديل صفحات مثل \"من نحن\" و \"شروط الخدمة\" و \"سياسة الإرجاع\"."
+    },
+    "pagesPageDesc": {
+        "en": "Create and manage informational pages for your store.",
+        "ar": "أنشئ وأدر الصفحات التعريفية لمتجرك."
+    },
+    "pagesNewPage": {
+        "en": "New Page",
+        "ar": "صفحة جديدة"
+    },
+    "pagesPageTitle": {
+        "en": "Title",
+        "ar": "العنوان"
+    },
+    "pagesPath": {
+        "en": "Path",
+        "ar": "المسار"
+    },
+    "pagesLastUpdated": {
+        "en": "Last Updated",
+        "ar": "آخر تحديث"
+    }
+}
